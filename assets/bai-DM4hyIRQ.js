@@ -1,0 +1,8 @@
+var e=[[`rong`,`Rộng hết dòng`],[`vua`,`Vừa, giữa trang`],[`nho`,`Nhỏ, giữa trang`],[`doi`,`Nửa trang, hai hình đứng cạnh nhau`],[`trang`,`Một trang riêng`]],t=/^\[\[anh:([0-9a-z]{26})\|(rong|vua|nho|doi|trang)\|(\d+(?:\.\d+)?)\|(.*)\]\]$/,n=`[[sang trang]]`;function r(e){let r=[],i=[],a=`van`,o=()=>{let e=i.join(`
+`).replace(/^\n+|\s+$/g,``);e.trim()&&r.push({t:a,s:e}),i=[]};for(let s of e.replace(/\r\n?/g,`
+`).split(`
+`)){let e=s.trim(),c=t.exec(e);if(c)o(),r.push({t:`anh`,id:c[1],kind:c[2],ratio:Math.min(8,Math.max(.12,+c[3]||1)),note:c[4]});else if(e===n)o(),r.push({t:`ngat`});else if(/^##\s+\S/.test(e))o(),r.push({t:`muc`,s:e.replace(/^##\s+/,``)});else{let t=/^>\s?/.test(e),n=t?`trich`:e||a===`trich`?`van`:a;n!==a&&(o(),a=n),i.push(t?e.replace(/^>\s?/,``):s)}}return o(),r}var i=e=>e.replace(/[\r\n]+/g,` `).trim(),a=e=>e.map(e=>e.t===`anh`?`[[anh:${e.id}|${e.kind}|${+e.ratio.toFixed(3)}|${i(e.note).replace(/\]\]/g,`)`)}]]`:e.t===`ngat`?n:e.t===`muc`?`## ${i(e.s)}`:e.t===`trich`?e.s.split(`
+`).map(e=>`> ${e}`).join(`
+`):e.s).filter(e=>e.trim()&&e!==`## `).join(`
+
+`);function o(e){let t=[];for(let n of e.matchAll(/\*\*(\S(?:.*?\S)?)\*\*|__(\S(?:.*?\S)?)__|(?:(?!\*\*\S.*?\S?\*\*|__\S.*?\S?__).)+/gs))n[1]===void 0?n[2]===void 0?t.push({s:n[0],b:!1,i:!1}):t.push(...o(n[2]).map(e=>({...e,i:!0}))):t.push(...o(n[1]).map(e=>({...e,b:!0})));return t}var s=e=>r(e).flatMap(e=>e.t===`anh`?[e.id]:[]);export{a,o as i,r as n,s as r,e as t};

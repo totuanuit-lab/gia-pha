@@ -1,0 +1,1 @@
+var e=new URL(`dam-4Mjq_vaa.ttf`,import.meta.url).href,t=new URL(`chu-BhtDLj2c.ttf`,import.meta.url).href;export{e as n,t};

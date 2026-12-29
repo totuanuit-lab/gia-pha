@@ -1,0 +1,1 @@
+var e=[[`cc-truoc`,`Căn cước, mặt trước`],[`cc-sau`,`Căn cước, mặt sau`],[`ho-khau`,`Sổ hộ khẩu`],[`nhan-khau`,`Giấy tờ nhân khẩu, cư trú`],[`khai-sinh`,`Giấy khai sinh`],[`ket-hon`,`Giấy kết hôn`],[`chung-tu`,`Giấy chứng tử`],[`khac`,`Giấy tờ khác`]],t=`giay-to-rieng`;export{e as n,t};
