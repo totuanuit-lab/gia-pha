@@ -1,0 +1,1 @@
+var e=new URL(`be-vietnam-pro-vietnamese-600-normal-B3OVNhyf.woff2`,import.meta.url).href;export{e as default};

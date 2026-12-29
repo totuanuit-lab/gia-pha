@@ -1,0 +1,1 @@
+var e=new URL(`be-vietnam-pro-latin-400-normal-C4cwcUh7.woff2`,import.meta.url).href;export{e as default};
