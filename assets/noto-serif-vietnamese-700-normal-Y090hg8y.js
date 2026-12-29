@@ -1,0 +1,1 @@
+var e=new URL(`noto-serif-vietnamese-700-normal-BKKhHiK1.woff2`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`noto-serif-latin-700-normal-B16Ft4r0.woff2`,import.meta.url).href;export{e as default};
